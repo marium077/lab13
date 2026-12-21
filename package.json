@@ -1,0 +1,25 @@
+
+{
+  "name": "lab13-web-security",
+  "version": "1.0.0",
+  "description": "Lab 13 - Web Security, Testing, and Hosting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "web-security",
+    "express",
+    "testing",
+    "hosting"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0"
+  }
+}
